@@ -32,5 +32,5 @@ while True:
 
     jugar = input("Quieres jugar de nuevo? (s/n)").lower()
     if jugar != 's':
-        print("Gracias por jugar")
+        print("Gracias por jugar\n")
         break
